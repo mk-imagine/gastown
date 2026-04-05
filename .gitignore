@@ -69,6 +69,10 @@ settings/
 .sqlhistory
 .fork-integration.json
 
+# Local fork working notes
+audit_trail/
+docs/fork-info/
+
 # Nix build
 result
 
